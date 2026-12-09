@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050407">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Minha Estante de Games: HTML, CSS, variável, array, loop for, jQuery, JSON, XML e API. Interfaces Web II, ETEC Taboão da Serra, 2º C.">
+  <title>Minha Estante de Games</title>
+  <link rel="icon" type="image/png" href="assets/favicon-ck.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para a estante</a>
+
+  <div class="vinheta" id="vinheta" aria-hidden="true">
+    <img src="assets/logo-ck.webp" alt="" width="150" height="150">
+    <p class="vinheta-texto">Conscious Knowledge apresenta</p>
+    <p class="vinheta-titulo">Minha Estante de Games</p>
+  </div>
+
+  <div class="fundo" aria-hidden="true">
+    <canvas id="estrelas"></canvas>
+    <div class="grade-chao"></div>
+    <div class="brilho brilho-roxo"></div>
+    <div class="brilho brilho-ouro"></div>
+  </div>
+
+  <header>
+    <div class="topo">
+      <a class="marca" href="#conteudo" aria-label="Conscious Knowledge, ir para a estante">
+        <img src="assets/logo-ck.webp" alt="" width="44" height="44">
+        <span><strong>Conscious</strong> Knowledge</span>
+      </a>
+      <p class="selo">Interfaces Web II · 2º C · Recuperação</p>
+    </div>
+
+    <div class="hero">
+      <div class="hero-texto">
+        <h1>Minha Estante de Games</h1>
+        <p id="saudacao" aria-live="polite">Carregando jogador...</p>
+        <p class="hero-chamada">Seis missões em uma página só: variável, array, loop, JSON, XML e uma API de promoções de verdade.</p>
+        <ol class="missoes" aria-label="Missões da atividade">
+          <li><span>1</span> HTML e CSS</li>
+          <li><span>2</span> Variável e array</li>
+          <li><span>3</span> Loop for</li>
+          <li><span>4</span> JSON</li>
+          <li><span>5</span> XML</li>
+          <li><span>6</span> API</li>
+        </ol>
+      </div>
+
+      <div class="cena-cubo" aria-hidden="true">
+        <div class="cubo-mira">
+          <div class="cubo">
+            <span class="face face-frente">HTML</span>
+            <span class="face face-tras">CSS</span>
+            <span class="face face-direita">JS</span>
+            <span class="face face-esquerda">$</span>
+            <span class="face face-topo">{ }</span>
+            <span class="face face-base">&lt;/&gt;</span>
+          </div>
+        </div>
+        <div class="sombra-cubo"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="caixa caixa-larga" aria-labelledby="titulo-mochila">
+      <h2 id="titulo-mochila">Minha Mochila de Jogos (Array + Loop)</h2>
+      <p class="explica">Cada jogo fica em um bolso do array, começando no bolso 0. O loop <code>for</code> passa por todos e coloca na prateleira.</p>
+      <ul id="lista-jogos" class="prateleira"></ul>
+      <div class="tabua" aria-hidden="true"></div>
+
+      <form id="form-jogo" class="form-jogo" novalidate>
+        <label for="campo-jogo">Colocar mais um jogo na mochila</label>
+        <div class="linha-form">
+          <input id="campo-jogo" type="text" maxlength="40" autocomplete="off" placeholder="Ex.: Hollow Knight" aria-describedby="aviso-jogo">
+          <button type="submit" class="botao-secundario">Guardar jogo</button>
+        </div>
+        <p id="aviso-jogo" class="aviso" aria-live="polite"></p>
+      </form>
+      <p id="contador-jogos" class="contador">0 jogos na mochila</p>
+    </section>
+
+    <section class="caixa" aria-labelledby="titulo-json">
+      <h2 id="titulo-json">Ficha do Jogo Destaque (JSON)</h2>
+      <div id="card-json" class="ficha"></div>
+      <button type="button" class="botao-codigo" aria-expanded="false" aria-controls="json-original">Ver o texto JSON original</button>
+      <pre id="json-original" class="codigo" hidden></pre>
+    </section>
+
+    <section class="caixa" aria-labelledby="titulo-xml">
+      <h2 id="titulo-xml">Etiqueta Secreta (XML)</h2>
+      <div id="card-xml" class="ficha"></div>
+      <button type="button" class="botao-codigo" aria-expanded="false" aria-controls="xml-original">Ver o texto XML original</button>
+      <pre id="xml-original" class="codigo" hidden></pre>
+    </section>
+
+    <section class="caixa caixa-larga" aria-labelledby="titulo-api">
+      <h2 id="titulo-api">Ofertas da Internet (API + jQuery)</h2>
+      <p class="explica">O botão chama a API pública da CheapShark, que responde em JSON com 3 promoções reais de jogos para PC. Os preços vêm em dólar.</p>
+      <button id="btn-api" type="button">Buscar 3 Promoções de Games</button>
+      <div id="lista-api" class="lista-api" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <img src="assets/logo-ck.webp" alt="Logo da Conscious Knowledge" width="64" height="64">
+    <div>
+      <p><strong>Gustavo Oliveira dos Santos</strong> · 2º C · Interfaces Web II</p>
+      <p>Prof. Clayton de Almeida Souza · ETEC Taboão da Serra · Atividade de Recuperação</p>
+      <p class="fonte-api">Promoções fornecidas pela API pública da <a href="https://www.cheapshark.com/" target="_blank" rel="noopener noreferrer">CheapShark</a>.</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

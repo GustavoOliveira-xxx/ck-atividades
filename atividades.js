@@ -1,5 +1,49 @@
 window.ACERVO_CK = [
   {
+    id: "estante-games",
+    titulo: "Minha Estante de Games",
+    subtitulo: "Atividade de Recuperação · variável, array, loop, JSON, XML e API",
+    disciplina: "Interface Web II",
+    sigla: "IW",
+    tipo: "Página com jQuery + pasta para entrega",
+    data: "2026-12-09",
+    turma: "2º C · M-Tec Informática para Internet",
+    resumo:
+      "Atividade individual de recuperação, Prof. Clayton de Almeida Souza. As 6 missões em index.html, " +
+      "style.css e script.js separados: título e botão estilizados com o bug da borda corrigido, nome do " +
+      "jogador em uma variável, jogos em um array mostrados com loop for, ficha lida de JSON com JSON.parse, " +
+      "etiqueta lida de XML com $.parseXML e .find(), e 3 promoções reais buscadas na API da CheapShark com " +
+      "$.getJSON. Os jogos viram caixas 3D numa estante, dá para guardar mais jogos na mochila e o visual " +
+      "segue a CK com vinheta, estrelas e cubo 3D.",
+    destaques: [
+      "Individual · 4º bimestre",
+      "6 missões completas",
+      "Estante 3D com o array",
+      "JSON e XML lidos",
+      "API CheapShark ao vivo",
+      "Visual CK com cubo 3D",
+    ],
+    tags: ["Atividade prática", "jQuery", "Array", "Loop", "JSON", "XML", "API", "3D", "Acessibilidade", "Responsivo"],
+    cor: "#a308c8",
+    href: "atividades/estante-games/projeto/index.html",
+    recursos: [
+      {
+        rotulo: "Abrir página",
+        href: "atividades/estante-games/projeto/index.html",
+        tipo: "Minha Estante de Games",
+        icone: "app",
+      },
+      {
+        rotulo: "Pasta para entrega",
+        href: "atividades/estante-games/EstanteGames_Gustavo_2C.zip",
+        tipo: "Pasta estante-games",
+        icone: "codigo",
+        baixar: true,
+      },
+    ],
+    status: "pronta",
+  },
+  {
     id: "turne-banda",
     titulo: "Organizando a Turnê de uma Banda",
     subtitulo: "Eco Lunar · Turnê Brasil 2026 com JSON, jQuery e AJAX",
